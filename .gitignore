@@ -1,0 +1,25 @@
+# Python backend
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# ML artifacts and generated files
+*.pkl
+*.joblib
+*.pickle
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
